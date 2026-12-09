@@ -1,0 +1,6 @@
+pipeline/data/
+__pycache__/
+*.pyc
+.evidence/
+.env*
+*.tsbuildinfo

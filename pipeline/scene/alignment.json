@@ -1,0 +1,45 @@
+{
+  "method": "One global proper similarity fitted to mutual SIFT source/render matches at COLMAP tracked points in two fixed calibrated Chrome renders; held out all three landmark regions (80-source-pixel radius).",
+  "matrix_row_major": [
+    [
+      0.9932772721802761,
+      0.07834896638887444,
+      -0.09432031464470828,
+      0.040784679679538374
+    ],
+    [
+      0.008102662775201053,
+      0.7262336798321762,
+      0.6885881286023886,
+      -3.722622744611807
+    ],
+    [
+      0.12234880115813608,
+      -0.6841642371989224,
+      0.7201282449063887,
+      -0.5117649267074137
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "fit_views": {
+    "1": 90,
+    "15": 121
+  },
+  "fit_matches": 211,
+  "fit_inliers": 178,
+  "fit_reprojection_source_px": {
+    "median": 1.7285712045635728,
+    "p95": 4.149988543580783,
+    "max": 5.5371192693855855
+  },
+  "heldout_point_ids": [
+    6941,
+    4585,
+    11761
+  ]
+}

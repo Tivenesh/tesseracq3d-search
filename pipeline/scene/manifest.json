@@ -1,0 +1,302 @@
+{
+  "repository": "promc/reconstruction-scenes",
+  "revision": "bb2ec30fd17ffb65e24ab40e713517d0c65de41b",
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2089,
+      "sha256": "498bfa5d93d8a4d1a1ed5685d60614a0059ad181465116f945b5a389204c1eb1"
+    },
+    {
+      "path": "chili-salmon-bowl/cameras.bin",
+      "bytes": 64,
+      "sha256": "818453ad0236873092e71391e0f14d7d060589fc9d6c9a116d882730576db999"
+    },
+    {
+      "path": "chili-salmon-bowl/frames.bin",
+      "bytes": 4292,
+      "sha256": "f0326e7c9b4fbe8363cb2f8515f74e3d967189fb2da20c7a618ac4b65c005a72"
+    },
+    {
+      "path": "chili-salmon-bowl/gsplat/chili-salmon-bowl.ply",
+      "bytes": 72413593,
+      "sha256": "e99f6e51bc3074c8a239e4e683d2d61aabde4dc054a6617dda64cb84f1b5953a"
+    },
+    {
+      "path": "chili-salmon-bowl/images.bin",
+      "bytes": 11851880,
+      "sha256": "330e023b11c37e3de2de973e0ad7d36b8672bdd487e686be811e942f29bd28b4"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161439.jpg",
+      "bytes": 3229343,
+      "sha256": "4b1b9ca9886f5b78789fbca62f2f7ee57135e66350a4a3d37c023388b94d23bf"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161442.jpg",
+      "bytes": 2989483,
+      "sha256": "835e17ef55ff02550d736ee9f7bcfaf475bd90f5f55e732941b45d73108dbd83"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161444.jpg",
+      "bytes": 3492692,
+      "sha256": "f13d4d2ee71b15f57515b8ce4585793b3c2a76449c9097c02ac4bf67138563ab"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161446.jpg",
+      "bytes": 2391817,
+      "sha256": "81820d7e4a97404fc2f9570d463d73281d27dda029ac7ac41c70b2b484a40d78"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161448.jpg",
+      "bytes": 3108407,
+      "sha256": "a4848f65bc0a031e3b3a490625bb4b05494dde92f20715cd71933e27879e3b9e"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161450.jpg",
+      "bytes": 3246517,
+      "sha256": "7544731130bc611407644228c18fd230a92ce64344d4d38dd7324803c9381593"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161452.jpg",
+      "bytes": 3417440,
+      "sha256": "01982f1cccfc496b05e8dec13f6754bd19a6fb79bbdd52c6f6550aff2bcfd0fb"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161453.jpg",
+      "bytes": 3361990,
+      "sha256": "f0cfab7ca0afa77f18b2f60a8d66b5fcdd7c8a4af0eebf58e543126ad066621a"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161457.jpg",
+      "bytes": 3592181,
+      "sha256": "0b08c4ca0941ca9ed379ffa920d1b5b309f87dd253a03deedd787f1bf22f1ca0"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161459.jpg",
+      "bytes": 2826118,
+      "sha256": "d049f3dfe544101e74d083ad4f3ea0b8f544474a20457b6b535d9d8676ba0f5f"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161528.jpg",
+      "bytes": 2103795,
+      "sha256": "2a6a1f4bfc8f16fdaaa3831296f6998d773dfb9588e2dc9a3f8b356a7a0e180b"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161530.jpg",
+      "bytes": 2571877,
+      "sha256": "6d73c577433707fd4f2a3098578aab38dd1cf3cc3f93cdb28f83c043a9939c5a"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161532.jpg",
+      "bytes": 1752419,
+      "sha256": "dd3d1d0e06f68938c7bfb6a7d3b849531086185735bb85423f64aee49131dd35"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161535.jpg",
+      "bytes": 1945584,
+      "sha256": "284ab0cac595f8e1f3af1ad252e7930962d4372dd769f7f8884a94a1a36c423f"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161537.jpg",
+      "bytes": 1910936,
+      "sha256": "1a1656a351af9da435d9b41621fc07504287445d74a01a0cfcd41ad79ac39119"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161538.jpg",
+      "bytes": 2708668,
+      "sha256": "d27dcdf703a9116e9012030e62a95af09b7dca99b9ce5647f8024a0abd48ac3c"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161540.jpg",
+      "bytes": 2798186,
+      "sha256": "c87ea6c81c0905d1af9348ac7f97a844b4ee9f207cc5accbafb1b0fbf72974c4"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161542.jpg",
+      "bytes": 2657989,
+      "sha256": "71da74b58ae65d0377cf74a951500bdbee4419f44f4a47cc59db26304173bb7b"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161543.jpg",
+      "bytes": 2512357,
+      "sha256": "1b6c5924340d45d50583204335926cf8a0993d3df6986f8c5ca5d07c8f11cc06"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161545.jpg",
+      "bytes": 1669801,
+      "sha256": "ade28f9f28d0737dc032f41569939b90f38a2e762fd108ed650630e7efbb7914"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161547.jpg",
+      "bytes": 1368080,
+      "sha256": "1f6d58012bb9e31f7badbf316166d1596a948902595cb1831a8b94a5cf0ecf62"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161548.jpg",
+      "bytes": 1696833,
+      "sha256": "1aebbd818bfdb59a6b52e955c28c14177881be0791364868839d766ee3e62acc"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161550.jpg",
+      "bytes": 2440647,
+      "sha256": "7ab30a31c2199561c78c4580b45938497a929991b7e7174ebee7b19e3ae114b5"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161551.jpg",
+      "bytes": 2458040,
+      "sha256": "44c7bf8b57915875420b04d1b00ddb57d4957073ee1ae3c56f645ebeab58f828"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161552.jpg",
+      "bytes": 2476923,
+      "sha256": "73ceac1fa42d540af347cacaf24394c5744104f4396da3c9f8ec4f5dd033e975"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161554.jpg",
+      "bytes": 2477482,
+      "sha256": "9a18ba00ea06dc6e9ad62db22d8b16ad57acfd9705be9d1b0ba657daf03931b1"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161556.jpg",
+      "bytes": 2710572,
+      "sha256": "cf3295ee66d1578e76f1f1dabb58280904f2813aca18a57c60ba41ed3a88543f"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161557.jpg",
+      "bytes": 2640482,
+      "sha256": "407eb7191143210d76c75f74c466da475ef84b4440575cff5d694339bd6c6779"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161604.jpg",
+      "bytes": 1852761,
+      "sha256": "991ccae99658e891e8350a84be176aa94038b3dc32395f44547c3cd38c522622"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161605.jpg",
+      "bytes": 1829739,
+      "sha256": "b2f5c55316eb5621900072be67b4e5ca469fc83b10441634c7e89e5f5337ec23"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161607.jpg",
+      "bytes": 1773971,
+      "sha256": "e1d7382039794c1bf68153fa0b44e24e37e9ddfa3b3cc475a59fd6a8dd2627c0"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161608.jpg",
+      "bytes": 2566353,
+      "sha256": "7a482ca878decd1908f25e16e2430fdb0604ee245c714cc6c56705706a86b551"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161611.jpg",
+      "bytes": 2447540,
+      "sha256": "554a9daf45c739c71b1ecb2f2f7b6467a49df99ff90caec52639256b7c4fb5da"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161618.jpg",
+      "bytes": 2402144,
+      "sha256": "42ca4afe66a8a65c4e327bc7e592c1be361b566d4d730d55c492bc6c6af5aff3"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161619.jpg",
+      "bytes": 2353025,
+      "sha256": "afef3a0c9fdf033ec82df9945c7d79a331676bfbc3c1f87e5bb101650b90ed31"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161620.jpg",
+      "bytes": 2310083,
+      "sha256": "4f9372671840770e4498530394b2ffb154e2ad9476c51316d0b7bcb69150e5e8"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161622.jpg",
+      "bytes": 2575409,
+      "sha256": "c21b39db32d0cf5efb85201f0a4b8edb80d710baa9ec962114a82a6bb291ef83"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161623.jpg",
+      "bytes": 2450828,
+      "sha256": "10bea0d17676c219a5119b0e80d928706b3852e4f93671eb6545deef48bb147f"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161624.jpg",
+      "bytes": 2501422,
+      "sha256": "316b7d3e7fa0d4e81fabce7a43598d2dd120a2bd10c3cef647c0cf2ed17c6e5b"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161625.jpg",
+      "bytes": 2438880,
+      "sha256": "9cc39ca16ca7fce29d133e15306e52fe09add00a426b712cbc943ac0d2be7893"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161626.jpg",
+      "bytes": 2424146,
+      "sha256": "9d4328033464b4e8fe1d9d4393d0cdb384017a0e1f926b2805ba56d16d060e0d"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161629.jpg",
+      "bytes": 2496597,
+      "sha256": "eabeb10758b1084e06d65503bcfc85f0a7cbc299369b419f02d06360b1696423"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161637.jpg",
+      "bytes": 2185033,
+      "sha256": "012ee77281c93e8ab59de20ca2c1dbf6ded285b9260178cb1df5d57062148c8d"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161638.jpg",
+      "bytes": 2294364,
+      "sha256": "85687707457148b99eab28d02cd1dd5fd11ea444c53fd8406a288aeaf5ae6223"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161639.jpg",
+      "bytes": 2357704,
+      "sha256": "87ce6fd85afcdf2f9113480e139de2d1d018b613de140c666fddb373f9ee1787"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161640.jpg",
+      "bytes": 2384570,
+      "sha256": "d51c9d3cf575a11b21d47a90b4c2c83d08b74306e62acc23ecb03433444ac096"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161642.jpg",
+      "bytes": 2448771,
+      "sha256": "84eeeb6e0cada1e3761ee43febf082a7bedd153be50cf16293a0ca76d9c38e0b"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161646.jpg",
+      "bytes": 2213132,
+      "sha256": "6d60b801dbbe94f88a31dd693f37ad0f1fcdf59aa49ed6dae43927ec430b551e"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161648.jpg",
+      "bytes": 2441631,
+      "sha256": "7b1fb573deeba373014aeba0705d34e931c8f39178099c7765ea1702607b4cb5"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161649.jpg",
+      "bytes": 2321154,
+      "sha256": "b50f94fa5483909e02c3dec7e1d2793ea80c0523f77a994623a02b585dd7f31b"
+    },
+    {
+      "path": "chili-salmon-bowl/images/IMG_20260201_161652.jpg",
+      "bytes": 2420479,
+      "sha256": "d8f9c0a544ed1148c98c225feee3ddc9d5c396b4f3d6038d8585f290cd933bae"
+    },
+    {
+      "path": "chili-salmon-bowl/points3D.bin",
+      "bytes": 1261240,
+      "sha256": "58a3169ce7cda2b3945700eff9bcc3c780dfca3d1094277f1da1ef653daa934c"
+    },
+    {
+      "path": "chili-salmon-bowl/project.ini",
+      "bytes": 6300,
+      "sha256": "373f55f313ddc128c171df8e379ec2ea172c5c4c3579e21cc446081b712188dc"
+    },
+    {
+      "path": "chili-salmon-bowl/rigs.bin",
+      "bytes": 24,
+      "sha256": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "note": "fixture",
+ "threshold": 0,
+ "positives": {
+  "hit": 0,
+  "total": 0
+ },
+ "negatives": {
+  "rejected": 0,
+  "total": 0
+ },
+ "rows": []
+}
