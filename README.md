@@ -4,7 +4,7 @@
 
 Type a phrase such as "crab stick" or "sprouts", and a pin lands on that object in a live 3D reconstruction, together with the original photos that support the match. When the phrase is not in the scene ("keyboard"), it answers *no confident match* instead of guessing.
 
-**Live demo:** LIVE_URL
+**Live demo:** https://tesseracq3d-search.vercel.app
 
 ![Tesseracq3d Search: "green leaf" lands a pin on the sprout in a live 3D scan](docs/screenshot.png)
 
